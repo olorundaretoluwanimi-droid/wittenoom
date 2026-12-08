@@ -302,8 +302,8 @@ function sAd(t, s) {
       wrapTxt(s.q[i], px, Y + 580, pw, { s: 27, it: 1, c: C.ink, a: seg(t, a0 + .3, a0 + .8) }, 36); });
     txt(s.src || '', W / 2, Y + h - 48, { s: 16, f: 'Mono', w: 600, ls: 1, c: C.ink2, al: 'center', a: seg(l, 1.5, 2) });
   } else if (s.mode === 'tour') {   // the tourist bureau ad itself, with its own words beside it
-    const [pw, phh] = fitBox('c_ad', 820, 560); cover(IM.c_ad, X + 70, Y + 120, pw, phh, { grade: 'm', still: 1 }); flashBox(1 - seg(l, .3, .42), X + 70, Y + 120, pw, phh);
-    s.q.forEach((ln, i) => txt(ln, X + 70 + pw + 50, Y + 190 + i * 62, { s: i === s.q.length - 1 ? 40 : 34, it: 1, c: C.ink, a: seg(l, 1 + i * .9, 1.5 + i * .9), id: 'aq' + i }));
+    const [pw, phh] = fitBox('c_ad', 760, 560); cover(IM.c_ad, X + 70, Y + 120, pw, phh, { grade: 'm', still: 1 }); flashBox(1 - seg(l, .3, .42), X + 70, Y + 120, pw, phh);
+    s.q.forEach((ln, i) => txt(ln, X + 70 + pw + 40, Y + 190 + i * 58, { s: i === s.q.length - 1 ? 30 : 25, it: 1, c: C.ink, a: seg(l, 1 + i * .9, 1.5 + i * .9), id: 'aq' + i }));
     txt('WESTERN AUSTRALIAN GOVERNMENT TOURIST BUREAU · 1960s', X + 70, Y + h - 120, { s: 22, f: 'Adv', ls: 3, c: C.ink, a: seg(l, 1, 1.5) });
     txt(s.src || '', X + 70, Y + h - 70, { s: 16, f: 'Mono', w: 600, ls: 1, c: C.ink2, a: seg(l, 1, 1.5) });
     if (s.stampAt != null) stamp('£77/10/0', X + 70 + pw - 120, Y + 120 + phh - 70, t, AT(s, s.stampAt), { s: 70, rot: -8, c: '#9c2f1f' });

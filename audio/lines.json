@@ -1,0 +1,948 @@
+[
+ {
+  "id": "h01",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen sixty-six, a government photographer stood in a playground in the far north of Western Australia, and wrote a caption.",
+  "subs": [
+   "In 1966, a government photographer stood in a playground",
+   "in the far north of Western Australia,",
+   "and wrote a caption."
+  ]
+ },
+ {
+  "id": "h02",
+  "chapter": "hook",
+  "voice": "",
+  "text": "",
+  "subs": [],
+  "card": {
+   "hold": 7.0,
+   "q": [
+    "At Wittenoom Gorge, playground equipment",
+    "was paid for by the sale of blue asbestos",
+    "from the mine in the hills behind the town."
+   ],
+   "who": "Australian News and Information Bureau",
+   "role": "PHOTO CAPTION, 1966",
+   "src": "NAA: A1200, L58071"
+  }
+ },
+ {
+  "id": "h03",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "He meant it as good news. His pictures showed sunny streets, company homes with lawns and bougainvillea, and a pub kept busy by asbestos. They went out to sell the town.",
+  "subs": [
+   "He meant it as good news.",
+   "His pictures showed sunny streets,",
+   "company homes with lawns and bougainvillea,",
+   "and a pub kept busy by asbestos.",
+   "They went out to sell the town."
+  ]
+ },
+ {
+  "id": "h04",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is what the town says now.",
+  "subs": [
+   "This is what the town says now."
+  ]
+ },
+ {
+  "id": "h05",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In between, about twelve thousand people lived there. Migrants on two-year contracts. Families. Children. Many of them were sent. And all along, the land belonged to the Banjima people.",
+  "subs": [
+   "In between, about 12,000 people lived there.",
+   "Migrants on two-year contracts. Families. Children.",
+   "Many of them were sent.",
+   "And all along, the land belonged to the Banjima people."
+  ]
+ },
+ {
+  "id": "h06",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is the story of how one town was advertised three times, and who paid for it. Every photograph is real, and every one is labelled with its place and its year.",
+  "subs": [
+   "This is the story of how one town was advertised three times,",
+   "and who paid for it.",
+   "Every photograph is real,",
+   "and every one is labelled with its place and its year."
+  ]
+ },
+ {
+  "id": "h06b",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is Wittenoom.",
+  "subs": [
+   "This is Wittenoom."
+  ]
+ },
+ {
+  "id": "h07",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is Works Town.",
+  "subs": [
+   "This is Works Town."
+  ]
+ },
+ {
+  "id": "b01",
+  "chapter": "ban",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Before. Banjima Country.",
+  "subs": [
+   "Before · Banjima Country"
+  ]
+ },
+ {
+  "id": "b02",
+  "chapter": "ban",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is the Hamersley Range, in the Pilbara, about fourteen hundred kilometres north of Perth. It is Banjima Country. The Banjima have their own name for this part of it.",
+  "subs": [
+   "This is the Hamersley Range, in the Pilbara,",
+   "about 1,400 kilometres north of Perth.",
+   "It is Banjima Country.",
+   "The Banjima have their own name for this part of it: Ngambigunha."
+  ]
+ },
+ {
+  "id": "b03",
+  "chapter": "ban",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Deep gorges cut into the range. Red rock, spinifex, still pools of water. And in the walls of the gorges, seams of a blue mineral.",
+  "subs": [
+   "Deep gorges cut into the range.",
+   "Red rock, spinifex, still pools of water.",
+   "And in the walls of the gorges, seams of a blue mineral."
+  ]
+ },
+ {
+  "id": "b04",
+  "chapter": "ban",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Then the pastoral stations came, with sheep and cattle, on leases over Banjima land. One of them was called Mulga Downs.",
+  "subs": [
+   "Then the pastoral stations came, with sheep and cattle,",
+   "on leases over Banjima land.",
+   "One of them was called Mulga Downs."
+  ]
+ },
+ {
+  "id": "b05",
+  "chapter": "ban",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen seventeen, the state's Mines Department recorded blue asbestos in the range. For twenty years, almost nothing happened. So why would anyone build a town out here?",
+  "subs": [
+   "In 1917, the state's Mines Department",
+   "recorded blue asbestos in the range.",
+   "For twenty years, almost nothing happened.",
+   "So why would anyone build a town out here?"
+  ]
+ },
+ {
+  "id": "r01",
+  "chapter": "c37",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen thirty-seven. The blue rock.",
+  "subs": [
+   "1937 · The blue rock"
+  ]
+ },
+ {
+  "id": "r02",
+  "chapter": "c37",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Lang Hancock ran Mulga Downs. By the late nineteen-thirties he saw that the blue rock in the gorges could be mined and milled on an industrial scale.",
+  "subs": [
+   "Lang Hancock ran Mulga Downs.",
+   "By the late 1930s he saw that the blue rock in the gorges",
+   "could be mined and milled on an industrial scale."
+  ]
+ },
+ {
+  "id": "r03",
+  "chapter": "c37",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The rock is crocidolite. Blue asbestos. Its fibres are long and fine, and they don't burn. After the war, the world wanted it, for insulation, for fireproofing, and for building.",
+  "subs": [
+   "The rock is crocidolite. Blue asbestos.",
+   "Its fibres are long and fine, and they don't burn.",
+   "After the war, the world wanted it,",
+   "for insulation, for fireproofing, and for building."
+  ]
+ },
+ {
+  "id": "r04",
+  "chapter": "c37",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen forty-three, Hancock and his partners sold the operation to Australian Blue Asbestos, a subsidiary of the Colonial Sugar Refining Company. C S R. Hancock stayed on to run the mine.",
+  "subs": [
+   "In 1943, Hancock and his partners sold the operation",
+   "to Australian Blue Asbestos,",
+   "a subsidiary of the Colonial Sugar Refining Company. CSR.",
+   "Hancock stayed on to run the mine."
+  ]
+ },
+ {
+  "id": "r05",
+  "chapter": "c37",
+  "voice": "",
+  "text": "",
+  "subs": [],
+  "card": {
+   "hold": 7.0,
+   "q": [
+    "The amount of asbestos on the Wittenoom field alone",
+    "is worth … more than all the gold",
+    "ever taken out of Australia."
+   ],
+   "who": "The Australian Women's Weekly",
+   "role": "1952",
+   "src": "As quoted by the National Archives of Australia"
+  }
+ },
+ {
+  "id": "r06",
+  "chapter": "c37",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "A sugar company, digging asbestos in the desert. It needed men to dig it. Who would come?",
+  "subs": [
+   "A sugar company, digging asbestos in the desert.",
+   "It needed men to dig it. Who would come?"
+  ]
+ },
+ {
+  "id": "a01",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen fifty. The first advertisement.",
+  "subs": [
+   "1950 · The first advertisement"
+  ]
+ },
+ {
+  "id": "a02",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "A mine needs workers, and workers need somewhere to live. The company built a town in the valley below the gorge. The townsite was gazetted on the second of May, nineteen fifty. The next year, at the company's request, it became Wittenoom Gorge.",
+  "subs": [
+   "A mine needs workers, and workers need somewhere to live.",
+   "The company built a town in the valley below the gorge.",
+   "The townsite was gazetted on 2 May 1950.",
+   "The next year, at the company's request,",
+   "it became Wittenoom Gorge."
+  ]
+ },
+ {
+  "id": "a03",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Then the government photographers came. Through the fifties and sixties, the Commonwealth sent them back again and again. And they made Wittenoom look like the easiest life in Australia.",
+  "subs": [
+   "Then the government photographers came.",
+   "Through the fifties and sixties,",
+   "the Commonwealth sent them back again and again.",
+   "And they made Wittenoom look like the easiest life in Australia."
+  ]
+ },
+ {
+  "id": "a04",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Their own captions did the selling.",
+  "subs": [
+   "Their own captions did the selling."
+  ]
+ },
+ {
+  "id": "a05",
+  "chapter": "c50",
+  "voice": "",
+  "text": "",
+  "subs": [],
+  "card": {
+   "hold": 9.5,
+   "kind": "ad",
+   "q": [
+    "“the broad sundrenched main street of Wittenoom”",
+    "“Company homes like these, tropical style, with well kept lawns, shady trees and flaming bougainvillea”",
+    "“Blue asbestos keeps the town and pub prosperous”"
+   ],
+   "who": "Australian News and Information Bureau",
+   "role": "PHOTO CAPTIONS, 1966",
+   "src": "NAA: A1200, L58067–L58069"
+  }
+ },
+ {
+  "id": "a06",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In the nineteen-fifties, Wittenoom was the biggest town in Western Australia north of the Tropic of Capricorn. It was held up as a model mining town.",
+  "subs": [
+   "In the 1950s, Wittenoom was the biggest town",
+   "in Western Australia north of the Tropic of Capricorn.",
+   "It was held up as a model mining town."
+  ]
+ },
+ {
+  "id": "a07",
+  "chapter": "c50",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The pictures went out to newspapers, and they helped sell Wittenoom to workers and their families. So who answered?",
+  "subs": [
+   "The pictures went out to newspapers,",
+   "and they helped sell Wittenoom to workers and their families.",
+   "So who answered?"
+  ]
+ },
+ {
+  "id": "k01",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen fifty-one. Sent on a contract.",
+  "subs": [
+   "1951 · Sent on a contract"
+  ]
+ },
+ {
+  "id": "k02",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The men came on contracts. Six months, if they were hired in Perth. Two years, if they came from Europe.",
+  "subs": [
+   "The men came on contracts.",
+   "Six months, if they were hired in Perth.",
+   "Two years, if they came from Europe."
+  ]
+ },
+ {
+  "id": "k03",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Many were Italians. Many were Displaced Persons, people the war had left without a home, brought to Australia and sent where the work was.",
+  "subs": [
+   "Many were Italians. Many were Displaced Persons,",
+   "people the war had left without a home,",
+   "brought to Australia and sent where the work was."
+  ]
+ },
+ {
+  "id": "k04",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen fifty-one, a young man named Spero Delpero signed a two-year contract. He thought it was for a hydro-electric plant. It was only when he got to Darwin that he learned where he was really going.",
+  "subs": [
+   "In 1951, a young man named Spero Delpero",
+   "signed a two-year contract.",
+   "He thought it was for a hydro-electric plant.",
+   "It was only when he got to Darwin",
+   "that he learned where he was really going."
+  ]
+ },
+ {
+  "id": "k05",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The asbestos mine at Wittenoom.",
+  "subs": [
+   "The asbestos mine at Wittenoom."
+  ]
+ },
+ {
+  "id": "k06",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The mill was full of dust. Asbestos dust was everywhere, and there was no getting away from it.",
+  "subs": [
+   "The mill was full of dust.",
+   "Asbestos dust was everywhere,",
+   "and there was no getting away from it."
+  ]
+ },
+ {
+  "id": "k07",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "More than forty per cent of the men stayed less than three months. Some lasted only weeks.",
+  "subs": [
+   "More than 40% of the men stayed less than three months.",
+   "Some lasted only weeks."
+  ]
+ },
+ {
+  "id": "k08",
+  "chapter": "c51",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Over the years, about seven thousand people worked for the company at Wittenoom. Most came and went. And the ones who stayed?",
+  "subs": [
+   "Over the years, about 7,000 people worked",
+   "for the company at Wittenoom.",
+   "Most came and went. And the ones who stayed?"
+  ]
+ },
+ {
+  "id": "f01",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen sixty-one. The families.",
+  "subs": [
+   "1961 · The families"
+  ]
+ },
+ {
+  "id": "f02",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "At the census on the thirtieth of June, nineteen sixty-one, Wittenoom had eight hundred and eighty-one people. Six hundred and one men, and two hundred and eighty women and girls.",
+  "subs": [
+   "At the census on 30 June 1961, Wittenoom had 881 people.",
+   "601 males, and 280 females."
+  ]
+ },
+ {
+  "id": "f03",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Up to two hundred families lived there at a time. Over the life of the town, about twelve thousand people called it home.",
+  "subs": [
+   "Up to 200 families lived there at a time.",
+   "Over the life of the town,",
+   "about 12,000 people called it home."
+  ]
+ },
+ {
+  "id": "f04",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "There was a hotel, a convent, a school and shops. There was a rock pool in the gorge that the locals used for swimming.",
+  "subs": [
+   "There was a hotel, a convent, a school and shops.",
+   "There was a rock pool in the gorge",
+   "that the locals used for swimming."
+  ]
+ },
+ {
+  "id": "f05",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The photographers came back in nineteen sixty-six. They photographed the schoolteacher, Mrs Bernice Modic, with her class. And two women with a cattle dog called Rebel, outside their company home.",
+  "subs": [
+   "The photographers came back in 1966.",
+   "They photographed the schoolteacher, Mrs Bernice Modic,",
+   "with her class.",
+   "And two women with a cattle dog called Rebel,",
+   "outside their company home."
+  ]
+ },
+ {
+  "id": "f06",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Most of the women never worked at the mine. Neither did the children. But the waste from the mill, the tailings, lay on the roads, in the playgrounds and in the yards of the town.",
+  "subs": [
+   "Most of the women never worked at the mine.",
+   "Neither did the children.",
+   "But the waste from the mill, the tailings,",
+   "lay on the roads, in the playgrounds",
+   "and in the yards of the town."
+  ]
+ },
+ {
+  "id": "f07",
+  "chapter": "c61",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "And the children played in it. Did anyone know?",
+  "subs": [
+   "And the children played in it.",
+   "Did anyone know?"
+  ]
+ },
+ {
+  "id": "w01",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen sixty-six. The warnings.",
+  "subs": [
+   "1966 · The warnings"
+  ]
+ },
+ {
+  "id": "w02",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The dangers of asbestos were recognised as early as nineteen hundred. The lung disease asbestosis was named in nineteen twenty-seven. Australia recorded its first case in nineteen thirty-three.",
+  "subs": [
+   "The dangers of asbestos were recognised as early as 1900.",
+   "The lung disease asbestosis was named in 1927.",
+   "Australia recorded its first case in 1933."
+  ]
+ },
+ {
+  "id": "w03",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "All of that, ten years before the company took over the mine.",
+  "subs": [
+   "All of that, ten years before the company took over the mine."
+  ]
+ },
+ {
+  "id": "w04",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen fifty-nine, the Western Australian Health Department found six cases of lung damage among Wittenoom workers.",
+  "subs": [
+   "In 1959, the Western Australian Health Department",
+   "found six cases of lung damage among Wittenoom workers."
+  ]
+ },
+ {
+  "id": "w05",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen sixty-two, Doctor McNulty diagnosed Australia's first case of mesothelioma, in a Wittenoom worker. Mesothelioma is a cancer of the lining of the lungs, caused by asbestos.",
+  "subs": [
+   "In 1962, Dr McNulty diagnosed Australia's first case",
+   "of mesothelioma, in a Wittenoom worker.",
+   "Mesothelioma is a cancer of the lining of the lungs,",
+   "caused by asbestos."
+  ]
+ },
+ {
+  "id": "w06",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The mine kept running.",
+  "subs": [
+   "The mine kept running."
+  ]
+ },
+ {
+  "id": "w07",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen sixty-six, a Commonwealth health officer criticised the dust at Wittenoom. Two weeks later, C S R closed the mine.",
+  "subs": [
+   "In 1966, a Commonwealth health officer",
+   "criticised the dust at Wittenoom.",
+   "Two weeks later, CSR closed the mine."
+  ]
+ },
+ {
+  "id": "w08",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "But not because of the dust. It closed Wittenoom because its profits were falling.",
+  "subs": [
+   "But not because of the dust.",
+   "It closed Wittenoom because its profits were falling."
+  ]
+ },
+ {
+  "id": "w09",
+  "chapter": "warn",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The mine was shut. The town was not. Why didn't the town close too?",
+  "subs": [
+   "The mine was shut. The town was not.",
+   "Why didn't the town close too?"
+  ]
+ },
+ {
+  "id": "t01",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen sixty-nine. The second advertisement.",
+  "subs": [
+   "1969 · The second advertisement"
+  ]
+ },
+ {
+  "id": "t02",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The state had found another use for Wittenoom. Its own Western Australian Government Tourist Bureau was selling winter there.",
+  "subs": [
+   "The state had found another use for Wittenoom.",
+   "Its own Western Australian Government Tourist Bureau",
+   "was selling winter there."
+  ]
+ },
+ {
+  "id": "t03",
+  "chapter": "c69",
+  "voice": "",
+  "text": "",
+  "subs": [],
+  "card": {
+   "hold": 8.5,
+   "kind": "ad2",
+   "q": [
+    "Why not shower with sunshine",
+    "this winter at Wittenoom.",
+    "11 days coach and air travel",
+    "through Australia's most colourful gorge country",
+    "— and for only £77/10/0"
+   ],
+   "who": "Western Australian Government Tourist Bureau",
+   "role": "ADVERTISEMENT, 1960s",
+   "src": "Photo of the advertisement: Wikimedia Commons (CC BY-SA 4.0)"
+  }
+ },
+ {
+  "id": "t04",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The fare is in pounds. Australia changed to dollars in February nineteen sixty-six. So this ran while the mine was still working.",
+  "subs": [
+   "The fare is in pounds.",
+   "Australia changed to dollars in February 1966.",
+   "So this ran while the mine was still working."
+  ]
+ },
+ {
+  "id": "t05",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "And after the mine closed, the tourists kept coming. A coach party from Centralian Tours took these photographs in Wittenoom Gorge in nineteen sixty-nine.",
+  "subs": [
+   "And after the mine closed, the tourists kept coming.",
+   "A coach party from Centralian Tours",
+   "took these photographs in Wittenoom Gorge in 1969."
+  ]
+ },
+ {
+  "id": "t06",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "There was an airport. Later, gem shops and a café. By nineteen seventy-nine, about a hundred people still lived there.",
+  "subs": [
+   "There was an airport. Later, gem shops and a café.",
+   "By 1979, about a hundred people still lived there."
+  ]
+ },
+ {
+  "id": "t07",
+  "chapter": "c69",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "But the men who had worked the mine were falling ill. When did someone say stop?",
+  "subs": [
+   "But the men who had worked the mine were falling ill.",
+   "When did someone say stop?"
+  ]
+ },
+ {
+  "id": "c01",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Nineteen eighty-eight. The court.",
+  "subs": [
+   "1988 · The court"
+  ]
+ },
+ {
+  "id": "c02",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "For years, former workers had tried to sue. In nineteen eighty-eight, they began to win.",
+  "subs": [
+   "For years, former workers had tried to sue.",
+   "In 1988, they began to win."
+  ]
+ },
+ {
+  "id": "c03",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In Victoria, a jury heard the case of a former Wittenoom worker named Rabenalt, who had mesothelioma. For the first time in an Australian negligence case, a jury found the company's conduct reckless, and awarded punitive damages. The decision stood on appeal.",
+  "subs": [
+   "In Victoria, a jury heard the case of a former Wittenoom worker",
+   "named Rabenalt, who had mesothelioma.",
+   "For the first time in an Australian negligence case,",
+   "a jury found the company's conduct reckless,",
+   "and awarded punitive damages.",
+   "The decision stood on appeal."
+  ]
+ },
+ {
+  "id": "c04",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In Perth that August, the Supreme Court of Western Australia found for two more Wittenoom men. One of them, Peter Heys, never heard the judgment. He had died on Good Friday.",
+  "subs": [
+   "In Perth that August, the Supreme Court of Western Australia",
+   "found for two more Wittenoom men.",
+   "One of them, Peter Heys, never heard the judgment.",
+   "He had died on Good Friday."
+  ]
+ },
+ {
+  "id": "c05",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Many more claims followed. So who pays today?",
+  "subs": [
+   "Many more claims followed.",
+   "So who pays today?"
+  ]
+ },
+ {
+  "id": "c06",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Some people are angry that the C S R name is still on sugar in the supermarket. But C S R sold its sugar business in twenty ten, to Wilmar International. The asbestos claims stayed with C S R Limited, the building products company.",
+  "subs": [
+   "Some people are angry that the CSR name",
+   "is still on sugar in the supermarket.",
+   "But CSR sold its sugar business in 2010, to Wilmar International.",
+   "The asbestos claims stayed with CSR Limited,",
+   "the building products company."
+  ]
+ },
+ {
+  "id": "c07",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In July twenty twenty-four, the French company Saint-Gobain took over C S R Limited, and with it, C S R's asbestos liabilities.",
+  "subs": [
+   "In July 2024, the French company Saint-Gobain",
+   "took over CSR Limited,",
+   "and with it, CSR's asbestos liabilities."
+  ]
+ },
+ {
+  "id": "c08",
+  "chapter": "c88",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The courts dealt with the people. And the town?",
+  "subs": [
+   "The courts dealt with the people.",
+   "And the town?"
+  ]
+ },
+ {
+  "id": "l01",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Twenty twenty-two. The last residents.",
+  "subs": [
+   "2022 · The last residents"
+  ]
+ },
+ {
+  "id": "l02",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Wittenoom wasn't closed in one go. The state wound it down. Services went, the name came off the road signs, and in two thousand and seven it stopped being an official town.",
+  "subs": [
+   "Wittenoom wasn't closed in one go.",
+   "The state wound it down.",
+   "Services went, the name came off the road signs,",
+   "and in 2007 it stopped being an official town."
+  ]
+ },
+ {
+  "id": "l03",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "People stayed anyway. Six in twenty fifteen. Four in twenty seventeen. Then three. Then two.",
+  "subs": [
+   "People stayed anyway.",
+   "Six in 2015. Four in 2017.",
+   "Then three. Then two."
+  ]
+ },
+ {
+  "id": "l04",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "On the twenty-fourth of March, twenty twenty-two, the Western Australian Parliament passed the Wittenoom Closure Bill, so the state could take the last private land.",
+  "subs": [
+   "On 24 March 2022, the Western Australian Parliament",
+   "passed the Wittenoom Closure Bill,",
+   "so the state could take the last private land."
+  ]
+ },
+ {
+  "id": "l05",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The last resident left on the eighth of September, twenty twenty-two.",
+  "subs": [
+   "The last resident left on 8 September 2022."
+  ]
+ },
+ {
+  "id": "l06",
+  "chapter": "c22",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Demolition began in May twenty twenty-three. The houses went. The tailings didn't. And the land?",
+  "subs": [
+   "Demolition began in May 2023.",
+   "The houses went. The tailings didn't.",
+   "And the land?"
+  ]
+ },
+ {
+  "id": "n01",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Now. The third sign.",
+  "subs": [
+   "Now · The third sign"
+  ]
+ },
+ {
+  "id": "n02",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "This is the last advertisement for Wittenoom. It was put up by the state, and it says: keep away.",
+  "subs": [
+   "This is the last advertisement for Wittenoom.",
+   "It was put up by the state, and it says: keep away."
+  ]
+ },
+ {
+  "id": "n03",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The contaminated area covers more than forty-six thousand hectares of Banjima native title land. It's been called the largest contaminated site in the southern hemisphere.",
+  "subs": [
+   "The contaminated area covers more than 46,000 hectares",
+   "of Banjima native title land.",
+   "It's been called the largest contaminated site",
+   "in the southern hemisphere."
+  ]
+ },
+ {
+  "id": "n04",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In twenty sixteen, a report by the state's senior scientific officer found that Banjima people had the highest rate of mesothelioma per head in the world.",
+  "subs": [
+   "In 2016, a report by the state's senior scientific officer",
+   "found that Banjima people had the highest rate",
+   "of mesothelioma per head in the world."
+  ]
+ },
+ {
+  "id": "n05",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Banjima Elder Maitland Parker died of mesothelioma in twenty twenty-four, after eight years of illness.",
+  "subs": [
+   "Banjima Elder Maitland Parker died of mesothelioma in 2024,",
+   "after eight years of illness."
+  ]
+ },
+ {
+  "id": "n06",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "On the twenty-fourth of February, twenty twenty-six, the Banjima Native Title Aboriginal Corporation took the State of Western Australia to the Federal Court. The claim has been reported at one and a half billion dollars.",
+  "subs": [
+   "On 24 February 2026, the Banjima Native Title",
+   "Aboriginal Corporation took the State of Western Australia",
+   "to the Federal Court.",
+   "The claim has been reported at $1.5 billion."
+  ]
+ },
+ {
+  "id": "n07",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "It asks for the old mines to be sealed, the tailings taken away, and the gorges, rivers and creeks put right. Then, compensation.",
+  "subs": [
+   "It asks for the old mines to be sealed, the tailings taken away,",
+   "and the gorges, rivers and creeks put right.",
+   "Then, compensation."
+  ]
+ },
+ {
+  "id": "n08",
+  "chapter": "now",
+  "voice": "",
+  "text": "",
+  "subs": [],
+  "card": {
+   "hold": 5.5,
+   "q": [
+    "Our connection to Banjima Country runs deep."
+   ],
+   "who": "Johnnell Parker",
+   "role": "DEPUTY CHAIR, BANJIMA NATIVE TITLE ABORIGINAL CORPORATION",
+   "src": "National Indigenous Times, 25 Feb 2026"
+  }
+ },
+ {
+  "id": "n09",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The National Archives says at least twelve hundred former residents and workers of Wittenoom have died of illnesses linked to asbestos. Many more live with the fear of it.",
+  "subs": [
+   "The National Archives says at least 1,200 former residents",
+   "and workers of Wittenoom have died of illnesses",
+   "linked to asbestos.",
+   "Many more live with the fear of it."
+  ]
+ },
+ {
+  "id": "n10",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen ninety, Midnight Oil sang about the Wittenoom miners, in Blue Sky Mine. The case is still before the court.",
+  "subs": [
+   "In 1990, Midnight Oil sang about the Wittenoom miners,",
+   "in Blue Sky Mine.",
+   "The case is still before the court."
+  ]
+ },
+ {
+  "id": "n11",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Three advertisements. One for workers. One for tourists. And one that says keep out.",
+  "subs": [
+   "Three advertisements. One for workers.",
+   "One for tourists. And one that says keep out."
+  ]
+ },
+ {
+  "id": "n12",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "The Banjima never needed one. It was their Country before the first sign went up, and it's their Country after the last.",
+  "subs": [
+   "The Banjima never needed one.",
+   "It was their Country before the first sign went up,",
+   "and it's their Country after the last."
+  ]
+ },
+ {
+  "id": "n13",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Did someone in your family live or work at Wittenoom? Tell us when, and what they did, in the comments.",
+  "subs": [
+   "Did someone in your family live or work at Wittenoom?",
+   "Tell us when, and what they did, in the comments."
+  ]
+ },
+ {
+  "id": "n14",
+  "chapter": "now",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "Next time on Works Town: Ford Geelong.",
+  "subs": [
+   "Next time on Works Town: Ford Geelong."
+  ]
+ }
+]
